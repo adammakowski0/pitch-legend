@@ -1,0 +1,39 @@
+/* Paleta prosto z gry (Theme w Akcja/PitchView.swift) — atrament i światło jupiterów. */
+:root{
+  --atrament:#0B0F17; --kafel:#131A26; --kreska:rgba(255,255,255,.09);
+  --papier:#F2F4F8;  --cichy:#8893A5;
+  --swiatlo:#FFC861; --rdzen:#FFE3A8; --akcent:#62B34F;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--atrament); color:var(--papier);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  /* ta sama poświata co na ekranie startowym gry */
+  background-image:radial-gradient(60rem 32rem at 50% -14rem, rgba(255,200,97,.10), transparent 70%);
+  background-repeat:no-repeat;
+}
+.ramka{max-width:46rem;margin:0 auto;padding:3.5rem 1rem 5rem}
+h1,h2,h3{font-family:Anton,Impact,"Haettenschweiler","Arial Narrow Bold",sans-serif;
+  font-weight:400;letter-spacing:.01em;line-height:1.12;margin:0}
+h1{font-size:clamp(2.2rem,8vw,3.2rem);text-transform:uppercase}
+h2{font-size:1.5rem;margin:2.75rem 0 .75rem;text-transform:uppercase}
+h3{font-size:1.05rem;margin:1.5rem 0 .35rem;font-family:inherit;font-weight:650}
+.nadtytul{color:var(--swiatlo);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 .6rem}
+.lid{color:var(--cichy);font-size:1.05rem;margin:.9rem 0 0}
+a{color:var(--akcent);text-underline-offset:3px}
+a:hover{color:var(--rdzen)}
+.karta{background:var(--kafel);border:1px solid var(--kreska);border-radius:20px;padding:1.25rem 1.35rem;margin:1rem 0}
+.karta p:last-child{margin-bottom:0}
+.cichy{color:var(--cichy)}
+.male{font-size:.875rem}
+hr{border:0;border-top:1px solid var(--kreska);margin:3rem 0}
+nav.jezyki{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.5rem 0 0}
+nav.jezyki a{display:inline-block;padding:.35rem .8rem;border:1px solid var(--kreska);
+  border-radius:999px;text-decoration:none;color:var(--cichy);font-size:.85rem}
+nav.jezyki a:hover{border-color:var(--swiatlo);color:var(--swiatlo)}
+footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--kreska);
+  color:var(--cichy);font-size:.875rem}
+footer a{color:var(--cichy)}
+ul{padding-left:1.15rem}
+li{margin:.3rem 0}
